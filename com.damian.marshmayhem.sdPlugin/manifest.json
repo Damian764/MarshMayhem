@@ -1,0 +1,56 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "UUID": "com.damian.marshmayhem",
+  "Name": "Marsh Mayhem",
+  "Version": "1.5.0.0",
+  "Author": "Damian",
+  "Description": "A play-money duck hunting slot for Stream Deck XL. Runs fully offline.",
+  "Category": "Marsh Mayhem",
+  "CategoryIcon": "imgs/category",
+  "Icon": "imgs/plugin",
+  "CodePath": "bin/plugin.js",
+  "SDKVersion": 2,
+  "Nodejs": {
+    "Version": "24"
+  },
+  "Software": {
+    "MinimumVersion": "7.1"
+  },
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    },
+    {
+      "Platform": "mac",
+      "MinimumVersion": "12"
+    }
+  ],
+  "Profiles": [
+    {
+      "Name": "profiles/Marsh Mayhem",
+      "DeviceType": 2,
+      "Readonly": false,
+      "DontAutoSwitchWhenInstalled": false
+    }
+  ],
+  "Actions": [
+    {
+      "UUID": "com.damian.marshmayhem.tile",
+      "Name": "Game Tile",
+      "Icon": "imgs/action",
+      "Controllers": [
+        "Keypad"
+      ],
+      "Tooltip": "Fill all 32 keys of an XL with this. Each key knows its job from its position.",
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "States": [
+        {
+          "Image": "imgs/key",
+          "ShowTitle": false
+        }
+      ]
+    }
+  ]
+}
